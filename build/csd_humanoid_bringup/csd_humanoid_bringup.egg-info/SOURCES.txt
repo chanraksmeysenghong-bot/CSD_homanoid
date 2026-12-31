@@ -1,0 +1,11 @@
+package.xml
+setup.cfg
+setup.py
+csd_humanoid_bringup/__init__.py
+csd_humanoid_bringup.egg-info/PKG-INFO
+csd_humanoid_bringup.egg-info/SOURCES.txt
+csd_humanoid_bringup.egg-info/dependency_links.txt
+csd_humanoid_bringup.egg-info/requires.txt
+csd_humanoid_bringup.egg-info/top_level.txt
+csd_humanoid_bringup.egg-info/zip-safe
+resource/csd_humanoid_bringup

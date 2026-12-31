@@ -1,0 +1,17 @@
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/urdf/kh_humanoid.urdf.xacro
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/launch/display.launch.py
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/ament_index/resource_index/package_run_dependencies/csd_humanoid_description
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/ament_index/resource_index/parent_prefix_path/csd_humanoid_description
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/environment/ament_prefix_path.sh
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/environment/ament_prefix_path.dsv
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/environment/path.sh
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/environment/path.dsv
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/local_setup.bash
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/local_setup.sh
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/local_setup.zsh
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/local_setup.dsv
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/package.dsv
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/ament_index/resource_index/packages/csd_humanoid_description
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/cmake/csd_humanoid_descriptionConfig.cmake
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/cmake/csd_humanoid_descriptionConfig-version.cmake
+/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/package.xml

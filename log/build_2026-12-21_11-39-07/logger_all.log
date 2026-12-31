@@ -1,0 +1,476 @@
+[0.341s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.342s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffff8a1e94f0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff8a1e9160>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff8a1e9160>>, mixin_verb=('build',))
+[0.479s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.480s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.480s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.480s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.480s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.480s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.481s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/mongkul/CSD_humanoid'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.569s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.570s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.571s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.571s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.571s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.572s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.573s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.574s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.574s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.575s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.575s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.575s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.575s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.575s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.575s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.576s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.576s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.576s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.576s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.576s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.576s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.576s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.576s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.577s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.577s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.577s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.578s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.578s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup) by extension 'ignore'
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup) by extension 'ignore_ament_install'
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup) by extensions ['colcon_pkg']
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup) by extension 'colcon_pkg'
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup) by extensions ['colcon_meta']
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup) by extension 'colcon_meta'
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup) by extensions ['ros']
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup) by extension 'ros'
+[0.588s] DEBUG:colcon.colcon_core.package_identification:Package 'src/csd_humanoid_bringup' with type 'ros.ament_python' and name 'csd_humanoid_bringup'
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup_empty) by extensions ['ignore', 'ignore_ament_install']
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup_empty) by extension 'ignore'
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup_empty) by extension 'ignore_ament_install'
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup_empty) by extensions ['colcon_pkg']
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup_empty) by extension 'colcon_pkg'
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup_empty) by extensions ['colcon_meta']
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup_empty) by extension 'colcon_meta'
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup_empty) by extensions ['ros']
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup_empty) by extension 'ros'
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup_empty) by extensions ['cmake', 'python']
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup_empty) by extension 'cmake'
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup_empty) by extension 'python'
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup_empty) by extensions ['python_setup_py']
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_bringup_empty) by extension 'python_setup_py'
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera) by extensions ['ignore', 'ignore_ament_install']
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera) by extension 'ignore'
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera) by extension 'ignore_ament_install'
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera) by extensions ['colcon_pkg']
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera) by extension 'colcon_pkg'
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera) by extensions ['colcon_meta']
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera) by extension 'colcon_meta'
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera) by extensions ['ros']
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera) by extension 'ros'
+[0.596s] DEBUG:colcon.colcon_core.package_identification:Package 'src/csd_humanoid_camera' with type 'ros.ament_python' and name 'csd_humanoid_camera'
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera_empty) by extensions ['ignore', 'ignore_ament_install']
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera_empty) by extension 'ignore'
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera_empty) by extension 'ignore_ament_install'
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera_empty) by extensions ['colcon_pkg']
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera_empty) by extension 'colcon_pkg'
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera_empty) by extensions ['colcon_meta']
+[0.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera_empty) by extension 'colcon_meta'
+[0.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera_empty) by extensions ['ros']
+[0.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera_empty) by extension 'ros'
+[0.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera_empty) by extensions ['cmake', 'python']
+[0.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera_empty) by extension 'cmake'
+[0.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera_empty) by extension 'python'
+[0.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera_empty) by extensions ['python_setup_py']
+[0.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_camera_empty) by extension 'python_setup_py'
+[0.599s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description) by extensions ['ignore', 'ignore_ament_install']
+[0.599s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description) by extension 'ignore'
+[0.599s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description) by extension 'ignore_ament_install'
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description) by extensions ['colcon_pkg']
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description) by extension 'colcon_pkg'
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description) by extensions ['colcon_meta']
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description) by extension 'colcon_meta'
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description) by extensions ['ros']
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description) by extension 'ros'
+[0.601s] DEBUG:colcon.colcon_core.package_identification:Package 'src/csd_humanoid_description' with type 'ros.ament_cmake' and name 'csd_humanoid_description'
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description_empty) by extensions ['ignore', 'ignore_ament_install']
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description_empty) by extension 'ignore'
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description_empty) by extension 'ignore_ament_install'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description_empty) by extensions ['colcon_pkg']
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description_empty) by extension 'colcon_pkg'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description_empty) by extensions ['colcon_meta']
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description_empty) by extension 'colcon_meta'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description_empty) by extensions ['ros']
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description_empty) by extension 'ros'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description_empty) by extensions ['cmake', 'python']
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description_empty) by extension 'cmake'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description_empty) by extension 'python'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description_empty) by extensions ['python_setup_py']
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_description_empty) by extension 'python_setup_py'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_fusion) by extensions ['ignore', 'ignore_ament_install']
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_fusion) by extension 'ignore'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_fusion) by extension 'ignore_ament_install'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_fusion) by extensions ['colcon_pkg']
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_fusion) by extension 'colcon_pkg'
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_fusion) by extensions ['colcon_meta']
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_fusion) by extension 'colcon_meta'
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_fusion) by extensions ['ros']
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_fusion) by extension 'ros'
+[0.608s] DEBUG:colcon.colcon_core.package_identification:Package 'src/csd_humanoid_fusion' with type 'ros.ament_python' and name 'csd_humanoid_fusion'
+[0.608s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_lidar) by extensions ['ignore', 'ignore_ament_install']
+[0.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_lidar) by extension 'ignore'
+[0.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_lidar) by extension 'ignore_ament_install'
+[0.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_lidar) by extensions ['colcon_pkg']
+[0.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_lidar) by extension 'colcon_pkg'
+[0.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_lidar) by extensions ['colcon_meta']
+[0.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_lidar) by extension 'colcon_meta'
+[0.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_lidar) by extensions ['ros']
+[0.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_lidar) by extension 'ros'
+[0.612s] DEBUG:colcon.colcon_core.package_identification:Package 'src/csd_humanoid_lidar' with type 'ros.ament_python' and name 'csd_humanoid_lidar'
+[0.612s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception) by extensions ['ignore', 'ignore_ament_install']
+[0.612s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception) by extension 'ignore'
+[0.613s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception) by extension 'ignore_ament_install'
+[0.613s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception) by extensions ['colcon_pkg']
+[0.613s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception) by extension 'colcon_pkg'
+[0.613s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception) by extensions ['colcon_meta']
+[0.613s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception) by extension 'colcon_meta'
+[0.613s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception) by extensions ['ros']
+[0.613s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception) by extension 'ros'
+[0.615s] DEBUG:colcon.colcon_core.package_identification:Package 'src/csd_humanoid_perception' with type 'ros.ament_python' and name 'csd_humanoid_perception'
+[0.615s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception_empty) by extensions ['ignore', 'ignore_ament_install']
+[0.615s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception_empty) by extension 'ignore'
+[0.616s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception_empty) by extension 'ignore_ament_install'
+[0.616s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception_empty) by extensions ['colcon_pkg']
+[0.616s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception_empty) by extension 'colcon_pkg'
+[0.616s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception_empty) by extensions ['colcon_meta']
+[0.616s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception_empty) by extension 'colcon_meta'
+[0.616s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception_empty) by extensions ['ros']
+[0.616s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception_empty) by extension 'ros'
+[0.616s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception_empty) by extensions ['cmake', 'python']
+[0.617s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception_empty) by extension 'cmake'
+[0.617s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception_empty) by extension 'python'
+[0.617s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception_empty) by extensions ['python_setup_py']
+[0.617s] Level 1:colcon.colcon_core.package_identification:_identify(src/csd_humanoid_perception_empty) by extension 'python_setup_py'
+[0.617s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.617s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.617s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.617s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.618s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.682s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.683s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.692s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 295 installed packages in /opt/ros/jazzy
+[0.698s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.826s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_bringup' build argument 'cmake_args' from command line to 'None'
+[0.826s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_bringup' build argument 'cmake_target' from command line to 'None'
+[0.826s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.826s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.827s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.827s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.827s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.827s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.827s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.827s] DEBUG:colcon.colcon_core.verb:Building package 'csd_humanoid_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mongkul/CSD_humanoid/build/csd_humanoid_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup', 'merge_install': False, 'path': '/home/mongkul/CSD_humanoid/src/csd_humanoid_bringup', 'symlink_install': True, 'test_result_base': None}
+[0.829s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_camera' build argument 'cmake_args' from command line to 'None'
+[0.829s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_camera' build argument 'cmake_target' from command line to 'None'
+[0.830s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_camera' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.830s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_camera' build argument 'cmake_clean_cache' from command line to 'False'
+[0.830s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_camera' build argument 'cmake_clean_first' from command line to 'False'
+[0.830s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_camera' build argument 'cmake_force_configure' from command line to 'False'
+[0.830s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_camera' build argument 'ament_cmake_args' from command line to 'None'
+[0.830s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_camera' build argument 'catkin_cmake_args' from command line to 'None'
+[0.830s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_camera' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.830s] DEBUG:colcon.colcon_core.verb:Building package 'csd_humanoid_camera' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mongkul/CSD_humanoid/build/csd_humanoid_camera', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera', 'merge_install': False, 'path': '/home/mongkul/CSD_humanoid/src/csd_humanoid_camera', 'symlink_install': True, 'test_result_base': None}
+[0.831s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_description' build argument 'cmake_args' from command line to 'None'
+[0.831s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_description' build argument 'cmake_target' from command line to 'None'
+[0.831s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.831s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.831s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.831s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.831s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.832s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.832s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.832s] DEBUG:colcon.colcon_core.verb:Building package 'csd_humanoid_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mongkul/CSD_humanoid/build/csd_humanoid_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mongkul/CSD_humanoid/install/csd_humanoid_description', 'merge_install': False, 'path': '/home/mongkul/CSD_humanoid/src/csd_humanoid_description', 'symlink_install': True, 'test_result_base': None}
+[0.833s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_fusion' build argument 'cmake_args' from command line to 'None'
+[0.833s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_fusion' build argument 'cmake_target' from command line to 'None'
+[0.833s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_fusion' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.833s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_fusion' build argument 'cmake_clean_cache' from command line to 'False'
+[0.833s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_fusion' build argument 'cmake_clean_first' from command line to 'False'
+[0.834s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_fusion' build argument 'cmake_force_configure' from command line to 'False'
+[0.834s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_fusion' build argument 'ament_cmake_args' from command line to 'None'
+[0.834s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_fusion' build argument 'catkin_cmake_args' from command line to 'None'
+[0.834s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_fusion' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.834s] DEBUG:colcon.colcon_core.verb:Building package 'csd_humanoid_fusion' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mongkul/CSD_humanoid/build/csd_humanoid_fusion', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion', 'merge_install': False, 'path': '/home/mongkul/CSD_humanoid/src/csd_humanoid_fusion', 'symlink_install': True, 'test_result_base': None}
+[0.835s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_lidar' build argument 'cmake_args' from command line to 'None'
+[0.835s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_lidar' build argument 'cmake_target' from command line to 'None'
+[0.835s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_lidar' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.835s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_lidar' build argument 'cmake_clean_cache' from command line to 'False'
+[0.835s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_lidar' build argument 'cmake_clean_first' from command line to 'False'
+[0.835s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_lidar' build argument 'cmake_force_configure' from command line to 'False'
+[0.835s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_lidar' build argument 'ament_cmake_args' from command line to 'None'
+[0.835s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_lidar' build argument 'catkin_cmake_args' from command line to 'None'
+[0.835s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_lidar' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.835s] DEBUG:colcon.colcon_core.verb:Building package 'csd_humanoid_lidar' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mongkul/CSD_humanoid/build/csd_humanoid_lidar', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar', 'merge_install': False, 'path': '/home/mongkul/CSD_humanoid/src/csd_humanoid_lidar', 'symlink_install': True, 'test_result_base': None}
+[0.836s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_perception' build argument 'cmake_args' from command line to 'None'
+[0.836s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_perception' build argument 'cmake_target' from command line to 'None'
+[0.836s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_perception' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.837s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_perception' build argument 'cmake_clean_cache' from command line to 'False'
+[0.838s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_perception' build argument 'cmake_clean_first' from command line to 'False'
+[0.838s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_perception' build argument 'cmake_force_configure' from command line to 'False'
+[0.839s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_perception' build argument 'ament_cmake_args' from command line to 'None'
+[0.839s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_perception' build argument 'catkin_cmake_args' from command line to 'None'
+[0.839s] Level 5:colcon.colcon_core.verb:set package 'csd_humanoid_perception' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.840s] DEBUG:colcon.colcon_core.verb:Building package 'csd_humanoid_perception' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mongkul/CSD_humanoid/build/csd_humanoid_perception', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception', 'merge_install': False, 'path': '/home/mongkul/CSD_humanoid/src/csd_humanoid_perception', 'symlink_install': True, 'test_result_base': None}
+[0.841s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.843s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.844s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/mongkul/CSD_humanoid/src/csd_humanoid_bringup' with build type 'ament_python'
+[0.844s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_bringup', 'ament_prefix_path')
+[0.862s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.863s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/share/csd_humanoid_bringup/hook/ament_prefix_path.ps1'
+[0.867s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/share/csd_humanoid_bringup/hook/ament_prefix_path.dsv'
+[0.869s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/share/csd_humanoid_bringup/hook/ament_prefix_path.sh'
+[0.871s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.872s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.883s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/mongkul/CSD_humanoid/src/csd_humanoid_camera' with build type 'ament_python'
+[0.884s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_camera', 'ament_prefix_path')
+[0.885s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/share/csd_humanoid_camera/hook/ament_prefix_path.ps1'
+[0.887s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/share/csd_humanoid_camera/hook/ament_prefix_path.dsv'
+[0.888s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/share/csd_humanoid_camera/hook/ament_prefix_path.sh'
+[0.889s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.889s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.896s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/mongkul/CSD_humanoid/src/csd_humanoid_description' with build type 'ament_cmake'
+[0.897s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/mongkul/CSD_humanoid/src/csd_humanoid_description'
+[0.898s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.898s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.908s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/mongkul/CSD_humanoid/src/csd_humanoid_fusion' with build type 'ament_python'
+[0.909s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_fusion', 'ament_prefix_path')
+[0.910s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/share/csd_humanoid_fusion/hook/ament_prefix_path.ps1'
+[0.911s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/share/csd_humanoid_fusion/hook/ament_prefix_path.dsv'
+[0.912s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/share/csd_humanoid_fusion/hook/ament_prefix_path.sh'
+[0.915s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.916s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.925s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/mongkul/CSD_humanoid/src/csd_humanoid_lidar' with build type 'ament_python'
+[0.925s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_lidar', 'ament_prefix_path')
+[0.926s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/share/csd_humanoid_lidar/hook/ament_prefix_path.ps1'
+[0.929s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/share/csd_humanoid_lidar/hook/ament_prefix_path.dsv'
+[0.930s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/share/csd_humanoid_lidar/hook/ament_prefix_path.sh'
+[0.931s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.931s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.938s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/mongkul/CSD_humanoid/src/csd_humanoid_perception' with build type 'ament_python'
+[0.939s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_perception', 'ament_prefix_path')
+[0.939s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/share/csd_humanoid_perception/hook/ament_prefix_path.ps1'
+[0.941s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/share/csd_humanoid_perception/hook/ament_prefix_path.dsv'
+[0.941s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/share/csd_humanoid_perception/hook/ament_prefix_path.sh'
+[0.942s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.943s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.543s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/mongkul/CSD_humanoid/src/csd_humanoid_bringup'
+[1.543s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.543s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.113s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/mongkul/CSD_humanoid/src/csd_humanoid_camera'
+[2.114s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.114s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.132s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/mongkul/CSD_humanoid/src/csd_humanoid_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mongkul/CSD_humanoid/install/csd_humanoid_description
+[2.765s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/mongkul/CSD_humanoid/src/csd_humanoid_fusion'
+[2.765s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.766s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.389s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/mongkul/CSD_humanoid/src/csd_humanoid_lidar'
+[3.389s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.390s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.045s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/mongkul/CSD_humanoid/src/csd_humanoid_perception'
+[4.045s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.046s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.512s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/mongkul/CSD_humanoid/src/csd_humanoid_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mongkul/CSD_humanoid/install/csd_humanoid_description
+[4.513s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mongkul/CSD_humanoid/build/csd_humanoid_description -- -j6 -l6
+[4.705s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mongkul/CSD_humanoid/build/csd_humanoid_description -- -j6 -l6
+[4.776s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/mongkul/CSD_humanoid/build/csd_humanoid_description
+[5.410s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(csd_humanoid_description)
+[5.414s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/mongkul/CSD_humanoid/build/csd_humanoid_description
+[5.450s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_description' for CMake module files
+[5.451s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_description' for CMake config files
+[5.452s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_description', 'cmake_prefix_path')
+[5.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/hook/cmake_prefix_path.ps1'
+[5.453s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/hook/cmake_prefix_path.dsv'
+[5.454s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/hook/cmake_prefix_path.sh'
+[5.466s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/bin'
+[5.466s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/lib/pkgconfig/csd_humanoid_description.pc'
+[5.476s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/lib/python3.12/site-packages'
+[5.477s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/bin'
+[5.478s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/package.ps1'
+[5.484s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/package.dsv'
+[5.491s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/package.sh'
+[5.493s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/package.bash'
+[5.503s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/package.zsh'
+[5.510s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/colcon-core/packages/csd_humanoid_description)
+[5.517s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(csd_humanoid_description)
+[5.518s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_description' for CMake module files
+[5.527s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_description' for CMake config files
+[5.531s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_description', 'cmake_prefix_path')
+[5.531s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/hook/cmake_prefix_path.ps1'
+[5.538s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/hook/cmake_prefix_path.dsv'
+[5.546s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/hook/cmake_prefix_path.sh'
+[5.550s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/bin'
+[5.551s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/lib/pkgconfig/csd_humanoid_description.pc'
+[5.551s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/lib/python3.12/site-packages'
+[5.552s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/bin'
+[5.553s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/package.ps1'
+[5.558s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/package.dsv'
+[5.564s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/package.sh'
+[5.565s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/package.bash'
+[5.566s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/package.zsh'
+[5.571s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/colcon-core/packages/csd_humanoid_description)
+[6.721s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, install_headers, install_lib, bdist, egg_info, bdist_dumb, bdist_rpm, build_clib, upload, symlink_data, setopt, update_catalog, build_scripts, install, clean, upload_docs, editable_wheel, easy_install, dist_info, build, register, develop, test, init_catalog, alias, saveopts, install_scripts, install_egg_info, build_ext, compile_catalog, build_py, install_data, bdist_wheel, bdist_egg, rotate, extract_messages, check
+[6.793s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, install_headers, install_lib, bdist, egg_info, bdist_dumb, bdist_rpm, build_clib, upload, symlink_data, setopt, update_catalog, build_scripts, install, clean, upload_docs, editable_wheel, easy_install, dist_info, build, register, develop, test, init_catalog, alias, saveopts, install_scripts, install_egg_info, build_ext, compile_catalog, build_py, install_data, bdist_wheel, bdist_egg, rotate, extract_messages, check
+[6.808s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, install_headers, install_lib, bdist, egg_info, bdist_dumb, bdist_rpm, build_clib, upload, symlink_data, setopt, update_catalog, build_scripts, install, clean, upload_docs, editable_wheel, easy_install, dist_info, build, register, develop, test, init_catalog, alias, saveopts, install_scripts, install_egg_info, build_ext, compile_catalog, build_py, install_data, bdist_wheel, bdist_egg, rotate, extract_messages, check
+[6.955s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, install_headers, install_lib, bdist, egg_info, bdist_dumb, bdist_rpm, build_clib, upload, symlink_data, setopt, update_catalog, build_scripts, install, clean, upload_docs, editable_wheel, easy_install, dist_info, build, register, develop, test, init_catalog, alias, saveopts, install_scripts, install_egg_info, build_ext, compile_catalog, build_py, install_data, bdist_wheel, bdist_egg, rotate, extract_messages, check
+[6.989s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, install_headers, install_lib, bdist, egg_info, bdist_dumb, bdist_rpm, build_clib, upload, symlink_data, setopt, update_catalog, build_scripts, install, clean, upload_docs, editable_wheel, easy_install, dist_info, build, register, develop, test, init_catalog, alias, saveopts, install_scripts, install_egg_info, build_ext, compile_catalog, build_py, install_data, bdist_wheel, bdist_egg, rotate, extract_messages, check
+[8.020s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --site-dirs, --quiet, --exclude-scripts, --uninstall, --multi-version, --force-installation-into-system-dir, --script-dir, --find-links, --prefix, --upgrade, --help, --local-snapshots-ok, --build-directory, --always-unzip, --no-deps, --allow-hosts, --version, --dry-run, --egg-path, --index-url, --zip-ok, --install-layout, --user, --no-find-links, --record, --verbose, --editable, --optimize, --install-dir, --always-copy, --no-user-cfg
+[8.023s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_perception': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mongkul/CSD_humanoid/build/csd_humanoid_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mongkul/CSD_humanoid/build/csd_humanoid_perception/build --no-deps symlink_data
+[8.078s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --site-dirs, --quiet, --exclude-scripts, --uninstall, --multi-version, --force-installation-into-system-dir, --script-dir, --find-links, --prefix, --upgrade, --help, --local-snapshots-ok, --build-directory, --always-unzip, --no-deps, --allow-hosts, --version, --dry-run, --egg-path, --index-url, --zip-ok, --install-layout, --user, --no-find-links, --record, --verbose, --editable, --optimize, --install-dir, --always-copy, --no-user-cfg
+[8.084s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_fusion': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mongkul/CSD_humanoid/build/csd_humanoid_fusion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mongkul/CSD_humanoid/build/csd_humanoid_fusion/build --no-deps symlink_data
+[8.190s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --site-dirs, --quiet, --exclude-scripts, --uninstall, --multi-version, --force-installation-into-system-dir, --script-dir, --find-links, --prefix, --upgrade, --help, --local-snapshots-ok, --build-directory, --always-unzip, --no-deps, --allow-hosts, --version, --dry-run, --egg-path, --index-url, --zip-ok, --install-layout, --user, --no-find-links, --record, --verbose, --editable, --optimize, --install-dir, --always-copy, --no-user-cfg
+[8.216s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_bringup': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mongkul/CSD_humanoid/build/csd_humanoid_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mongkul/CSD_humanoid/build/csd_humanoid_bringup/build --no-deps symlink_data
+[8.226s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --site-dirs, --quiet, --exclude-scripts, --uninstall, --multi-version, --force-installation-into-system-dir, --script-dir, --find-links, --prefix, --upgrade, --help, --local-snapshots-ok, --build-directory, --always-unzip, --no-deps, --allow-hosts, --version, --dry-run, --egg-path, --index-url, --zip-ok, --install-layout, --user, --no-find-links, --record, --verbose, --editable, --optimize, --install-dir, --always-copy, --no-user-cfg
+[8.231s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_camera': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mongkul/CSD_humanoid/build/csd_humanoid_camera/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mongkul/CSD_humanoid/build/csd_humanoid_camera/build --no-deps symlink_data
+[8.261s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --site-dirs, --quiet, --exclude-scripts, --uninstall, --multi-version, --force-installation-into-system-dir, --script-dir, --find-links, --prefix, --upgrade, --help, --local-snapshots-ok, --build-directory, --always-unzip, --no-deps, --allow-hosts, --version, --dry-run, --egg-path, --index-url, --zip-ok, --install-layout, --user, --no-find-links, --record, --verbose, --editable, --optimize, --install-dir, --always-copy, --no-user-cfg
+[8.264s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_lidar': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mongkul/CSD_humanoid/build/csd_humanoid_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mongkul/CSD_humanoid/build/csd_humanoid_lidar/build --no-deps symlink_data
+[10.099s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_perception', 'pythonpath_develop')
+[10.100s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/build/csd_humanoid_perception/share/csd_humanoid_perception/hook/pythonpath_develop.ps1'
+[10.101s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/build/csd_humanoid_perception/share/csd_humanoid_perception/hook/pythonpath_develop.dsv'
+[10.105s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/build/csd_humanoid_perception/share/csd_humanoid_perception/hook/pythonpath_develop.sh'
+[10.107s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception' for CMake module files
+[10.109s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception' for CMake config files
+[10.110s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/lib'
+[10.110s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/bin'
+[10.118s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/lib/pkgconfig/csd_humanoid_perception.pc'
+[10.119s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/lib/python3.12/site-packages'
+[10.119s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_perception', 'pythonpath')
+[10.120s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/share/csd_humanoid_perception/hook/pythonpath.ps1'
+[10.121s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/share/csd_humanoid_perception/hook/pythonpath.dsv'
+[10.106s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_perception' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mongkul/CSD_humanoid/build/csd_humanoid_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mongkul/CSD_humanoid/build/csd_humanoid_perception/build --no-deps symlink_data
+[10.122s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/share/csd_humanoid_perception/hook/pythonpath.sh'
+[10.127s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/bin'
+[10.128s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(csd_humanoid_perception)
+[10.129s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/share/csd_humanoid_perception/package.ps1'
+[10.132s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/share/csd_humanoid_perception/package.dsv'
+[10.133s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/share/csd_humanoid_perception/package.sh'
+[10.134s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/share/csd_humanoid_perception/package.bash'
+[10.135s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/share/csd_humanoid_perception/package.zsh'
+[10.136s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/share/colcon-core/packages/csd_humanoid_perception)
+[10.417s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_camera', 'pythonpath_develop')
+[10.419s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/build/csd_humanoid_camera/share/csd_humanoid_camera/hook/pythonpath_develop.ps1'
+[10.420s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/build/csd_humanoid_camera/share/csd_humanoid_camera/hook/pythonpath_develop.dsv'
+[10.421s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/build/csd_humanoid_camera/share/csd_humanoid_camera/hook/pythonpath_develop.sh'
+[10.418s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_camera' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mongkul/CSD_humanoid/build/csd_humanoid_camera/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mongkul/CSD_humanoid/build/csd_humanoid_camera/build --no-deps symlink_data
+[10.423s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera' for CMake module files
+[10.425s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera' for CMake config files
+[10.426s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/lib'
+[10.427s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/bin'
+[10.427s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/lib/pkgconfig/csd_humanoid_camera.pc'
+[10.428s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/lib/python3.12/site-packages'
+[10.428s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_camera', 'pythonpath')
+[10.429s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/share/csd_humanoid_camera/hook/pythonpath.ps1'
+[10.431s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/share/csd_humanoid_camera/hook/pythonpath.dsv'
+[10.432s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/share/csd_humanoid_camera/hook/pythonpath.sh'
+[10.434s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/bin'
+[10.434s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(csd_humanoid_camera)
+[10.436s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/share/csd_humanoid_camera/package.ps1'
+[10.438s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/share/csd_humanoid_camera/package.dsv'
+[10.439s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/share/csd_humanoid_camera/package.sh'
+[10.440s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/share/csd_humanoid_camera/package.bash'
+[10.441s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/share/csd_humanoid_camera/package.zsh'
+[10.442s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mongkul/CSD_humanoid/install/csd_humanoid_camera/share/colcon-core/packages/csd_humanoid_camera)
+[10.610s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_lidar', 'pythonpath_develop')
+[10.611s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/build/csd_humanoid_lidar/share/csd_humanoid_lidar/hook/pythonpath_develop.ps1'
+[10.612s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_lidar' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mongkul/CSD_humanoid/build/csd_humanoid_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mongkul/CSD_humanoid/build/csd_humanoid_lidar/build --no-deps symlink_data
+[10.614s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/build/csd_humanoid_lidar/share/csd_humanoid_lidar/hook/pythonpath_develop.dsv'
+[10.616s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/build/csd_humanoid_lidar/share/csd_humanoid_lidar/hook/pythonpath_develop.sh'
+[10.619s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar' for CMake module files
+[10.620s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar' for CMake config files
+[10.621s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/lib'
+[10.621s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/bin'
+[10.622s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/lib/pkgconfig/csd_humanoid_lidar.pc'
+[10.622s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/lib/python3.12/site-packages'
+[10.623s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_lidar', 'pythonpath')
+[10.623s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/share/csd_humanoid_lidar/hook/pythonpath.ps1'
+[10.624s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/share/csd_humanoid_lidar/hook/pythonpath.dsv'
+[10.625s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/share/csd_humanoid_lidar/hook/pythonpath.sh'
+[10.627s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/bin'
+[10.627s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(csd_humanoid_lidar)
+[10.627s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/share/csd_humanoid_lidar/package.ps1'
+[10.629s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/share/csd_humanoid_lidar/package.dsv'
+[10.630s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/share/csd_humanoid_lidar/package.sh'
+[10.633s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/share/csd_humanoid_lidar/package.bash'
+[10.635s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/share/csd_humanoid_lidar/package.zsh'
+[10.636s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/share/colcon-core/packages/csd_humanoid_lidar)
+[10.639s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_bringup', 'pythonpath_develop')
+[10.639s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/build/csd_humanoid_bringup/share/csd_humanoid_bringup/hook/pythonpath_develop.ps1'
+[10.640s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_bringup' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mongkul/CSD_humanoid/build/csd_humanoid_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mongkul/CSD_humanoid/build/csd_humanoid_bringup/build --no-deps symlink_data
+[10.641s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/build/csd_humanoid_bringup/share/csd_humanoid_bringup/hook/pythonpath_develop.dsv'
+[10.642s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/build/csd_humanoid_bringup/share/csd_humanoid_bringup/hook/pythonpath_develop.sh'
+[10.643s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup' for CMake module files
+[10.644s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup' for CMake config files
+[10.645s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/lib'
+[10.646s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/bin'
+[10.646s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/lib/pkgconfig/csd_humanoid_bringup.pc'
+[10.646s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/lib/python3.12/site-packages'
+[10.647s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_bringup', 'pythonpath')
+[10.647s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/share/csd_humanoid_bringup/hook/pythonpath.ps1'
+[10.648s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/share/csd_humanoid_bringup/hook/pythonpath.dsv'
+[10.649s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/share/csd_humanoid_bringup/hook/pythonpath.sh'
+[10.651s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/bin'
+[10.651s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(csd_humanoid_bringup)
+[10.651s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/share/csd_humanoid_bringup/package.ps1'
+[10.653s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/share/csd_humanoid_bringup/package.dsv'
+[10.654s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/share/csd_humanoid_bringup/package.sh'
+[10.655s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/share/csd_humanoid_bringup/package.bash'
+[10.656s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/share/csd_humanoid_bringup/package.zsh'
+[10.657s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup/share/colcon-core/packages/csd_humanoid_bringup)
+[10.658s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_fusion', 'pythonpath_develop')
+[10.659s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/build/csd_humanoid_fusion/share/csd_humanoid_fusion/hook/pythonpath_develop.ps1'
+[10.660s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_fusion' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mongkul/CSD_humanoid/build/csd_humanoid_fusion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mongkul/CSD_humanoid/build/csd_humanoid_fusion/build --no-deps symlink_data
+[10.661s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/build/csd_humanoid_fusion/share/csd_humanoid_fusion/hook/pythonpath_develop.dsv'
+[10.662s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/build/csd_humanoid_fusion/share/csd_humanoid_fusion/hook/pythonpath_develop.sh'
+[10.663s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion' for CMake module files
+[10.664s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion' for CMake config files
+[10.665s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/lib'
+[10.665s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/bin'
+[10.665s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/lib/pkgconfig/csd_humanoid_fusion.pc'
+[10.666s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/lib/python3.12/site-packages'
+[10.666s] Level 1:colcon.colcon_core.shell:create_environment_hook('csd_humanoid_fusion', 'pythonpath')
+[10.667s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/share/csd_humanoid_fusion/hook/pythonpath.ps1'
+[10.668s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/share/csd_humanoid_fusion/hook/pythonpath.dsv'
+[10.669s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/share/csd_humanoid_fusion/hook/pythonpath.sh'
+[10.670s] Level 1:colcon.colcon_core.environment:checking '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/bin'
+[10.671s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(csd_humanoid_fusion)
+[10.671s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/share/csd_humanoid_fusion/package.ps1'
+[10.673s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/share/csd_humanoid_fusion/package.dsv'
+[10.674s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/share/csd_humanoid_fusion/package.sh'
+[10.675s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/share/csd_humanoid_fusion/package.bash'
+[10.676s] INFO:colcon.colcon_core.shell:Creating package script '/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/share/csd_humanoid_fusion/package.zsh'
+[10.676s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/share/colcon-core/packages/csd_humanoid_fusion)
+[10.677s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[10.678s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[10.678s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[10.678s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[10.706s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[10.706s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[10.706s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[10.786s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[10.788s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mongkul/CSD_humanoid/install/local_setup.ps1'
+[10.791s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/mongkul/CSD_humanoid/install/_local_setup_util_ps1.py'
+[10.793s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mongkul/CSD_humanoid/install/setup.ps1'
+[10.796s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mongkul/CSD_humanoid/install/local_setup.sh'
+[10.797s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/mongkul/CSD_humanoid/install/_local_setup_util_sh.py'
+[10.799s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mongkul/CSD_humanoid/install/setup.sh'
+[10.801s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mongkul/CSD_humanoid/install/local_setup.bash'
+[10.802s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mongkul/CSD_humanoid/install/setup.bash'
+[10.804s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mongkul/CSD_humanoid/install/local_setup.zsh'
+[10.806s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mongkul/CSD_humanoid/install/setup.zsh'

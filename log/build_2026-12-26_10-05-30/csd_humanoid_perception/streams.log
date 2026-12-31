@@ -1,0 +1,15 @@
+[3.360s] Invoking command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_perception': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mongkul/CSD_humanoid/build/csd_humanoid_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(yolo26_env) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mongkul/CSD_humanoid/build/csd_humanoid_perception/build --no-deps symlink_data
+[4.258s] running develop
+[4.835s] running egg_info
+[4.892s] writing csd_humanoid_perception.egg-info/PKG-INFO
+[4.892s] writing dependency_links to csd_humanoid_perception.egg-info/dependency_links.txt
+[4.892s] writing requirements to csd_humanoid_perception.egg-info/requires.txt
+[4.893s] writing top-level names to csd_humanoid_perception.egg-info/top_level.txt
+[5.004s] reading manifest file 'csd_humanoid_perception.egg-info/SOURCES.txt'
+[5.014s] writing manifest file 'csd_humanoid_perception.egg-info/SOURCES.txt'
+[5.074s] running build_ext
+[5.075s] Creating /home/mongkul/CSD_humanoid/install/csd_humanoid_perception/lib/python3.12/site-packages/csd-humanoid-perception.egg-link (link to .)
+[5.077s] 
+[5.077s] Installed /home/mongkul/CSD_humanoid/build/csd_humanoid_perception
+[5.078s] running symlink_data
+[5.200s] Invoked command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_perception' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mongkul/CSD_humanoid/build/csd_humanoid_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_perception/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(yolo26_env) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mongkul/CSD_humanoid/build/csd_humanoid_perception/build --no-deps symlink_data

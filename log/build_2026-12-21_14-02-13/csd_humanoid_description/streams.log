@@ -1,0 +1,28 @@
+[0.036s] Invoking command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/mongkul/CSD_humanoid/install/csd_humanoid_perception:/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar:/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion:/home/mongkul/CSD_humanoid/install/csd_humanoid_camera:/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mongkul/CSD_humanoid/build/csd_humanoid_description -- -j6 -l6
+[0.128s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.771s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.116s] -- Configuring done (1.0s)
+[1.127s] -- Generating done (0.0s)
+[1.130s] -- Build files have been written to: /home/mongkul/CSD_humanoid/build/csd_humanoid_description
+[1.183s] Invoked command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/mongkul/CSD_humanoid/install/csd_humanoid_perception:/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar:/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion:/home/mongkul/CSD_humanoid/install/csd_humanoid_camera:/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mongkul/CSD_humanoid/build/csd_humanoid_description -- -j6 -l6
+[1.204s] Invoking command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/mongkul/CSD_humanoid/install/csd_humanoid_perception:/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar:/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion:/home/mongkul/CSD_humanoid/install/csd_humanoid_camera:/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/mongkul/CSD_humanoid/build/csd_humanoid_description
+[1.221s] -- Install configuration: ""
+[1.222s] -- Execute custom install script
+[1.223s] -- Symlinking: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/urdf/kh_humanoid.urdf.xacro
+[1.249s] -- Symlinking: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/launch/display.launch.py
+[1.276s] -- Up-to-date symlink: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/ament_index/resource_index/package_run_dependencies/csd_humanoid_description
+[1.276s] -- Up-to-date symlink: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/ament_index/resource_index/parent_prefix_path/csd_humanoid_description
+[1.277s] -- Up-to-date symlink: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/environment/ament_prefix_path.sh
+[1.277s] -- Up-to-date symlink: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/environment/ament_prefix_path.dsv
+[1.277s] -- Up-to-date symlink: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/environment/path.sh
+[1.278s] -- Up-to-date symlink: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/environment/path.dsv
+[1.278s] -- Up-to-date symlink: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/local_setup.bash
+[1.278s] -- Up-to-date symlink: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/local_setup.sh
+[1.278s] -- Up-to-date symlink: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/local_setup.zsh
+[1.279s] -- Up-to-date symlink: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/local_setup.dsv
+[1.279s] -- Symlinking: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/package.dsv
+[1.304s] -- Up-to-date symlink: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/ament_index/resource_index/packages/csd_humanoid_description
+[1.304s] -- Up-to-date symlink: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/cmake/csd_humanoid_descriptionConfig.cmake
+[1.305s] -- Up-to-date symlink: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/cmake/csd_humanoid_descriptionConfig-version.cmake
+[1.305s] -- Up-to-date symlink: /home/mongkul/CSD_humanoid/install/csd_humanoid_description/share/csd_humanoid_description/package.xml
+[1.310s] Invoked command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/mongkul/CSD_humanoid/install/csd_humanoid_perception:/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar:/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion:/home/mongkul/CSD_humanoid/install/csd_humanoid_camera:/home/mongkul/CSD_humanoid/install/csd_humanoid_bringup:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/mongkul/CSD_humanoid/build/csd_humanoid_description

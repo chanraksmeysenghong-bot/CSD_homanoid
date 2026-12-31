@@ -1,0 +1,3 @@
+[console_scripts]
+camera_calibration_node = csd_humanoid_camera.camera_calibration_node:main
+camera_node = csd_humanoid_camera.camera_node:main

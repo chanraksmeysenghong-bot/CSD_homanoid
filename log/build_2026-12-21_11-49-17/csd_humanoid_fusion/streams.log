@@ -1,0 +1,15 @@
+[6.938s] Invoking command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_fusion': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mongkul/CSD_humanoid/build/csd_humanoid_fusion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mongkul/CSD_humanoid/build/csd_humanoid_fusion/build --no-deps symlink_data
+[8.202s] running develop
+[8.855s] running egg_info
+[8.908s] writing csd_humanoid_fusion.egg-info/PKG-INFO
+[8.909s] writing dependency_links to csd_humanoid_fusion.egg-info/dependency_links.txt
+[8.912s] writing requirements to csd_humanoid_fusion.egg-info/requires.txt
+[8.912s] writing top-level names to csd_humanoid_fusion.egg-info/top_level.txt
+[9.155s] reading manifest file 'csd_humanoid_fusion.egg-info/SOURCES.txt'
+[9.156s] writing manifest file 'csd_humanoid_fusion.egg-info/SOURCES.txt'
+[9.222s] running build_ext
+[9.224s] Creating /home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/lib/python3.12/site-packages/csd-humanoid-fusion.egg-link (link to .)
+[9.235s] 
+[9.235s] Installed /home/mongkul/CSD_humanoid/build/csd_humanoid_fusion
+[9.235s] running symlink_data
+[9.443s] Invoked command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_fusion' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mongkul/CSD_humanoid/build/csd_humanoid_fusion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_fusion/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mongkul/CSD_humanoid/build/csd_humanoid_fusion/build --no-deps symlink_data

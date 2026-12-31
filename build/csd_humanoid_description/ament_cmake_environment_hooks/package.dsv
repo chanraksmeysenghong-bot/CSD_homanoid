@@ -1,0 +1,4 @@
+source;share/csd_humanoid_description/local_setup.bash
+source;share/csd_humanoid_description/local_setup.dsv
+source;share/csd_humanoid_description/local_setup.sh
+source;share/csd_humanoid_description/local_setup.zsh

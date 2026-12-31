@@ -1,0 +1,2 @@
+[console_scripts]
+temporary_odometry_node = csd_humanoid_fusion.temporary_odometry_node:main

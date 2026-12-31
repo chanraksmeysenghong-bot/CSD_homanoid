@@ -1,0 +1,2 @@
+[console_scripts]
+yolo26_node = csd_humanoid_perception.yolo26_node:main

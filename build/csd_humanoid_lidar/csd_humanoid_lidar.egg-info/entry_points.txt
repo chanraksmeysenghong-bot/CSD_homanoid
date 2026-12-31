@@ -1,0 +1,4 @@
+[console_scripts]
+lidar_clustering_node = csd_humanoid_lidar.lidar_clustering_node:main
+lidar_obstacle_node = csd_humanoid_lidar.lidar_obstacle_node:main
+lidar_pointcloud_node = csd_humanoid_lidar.lidar_pointcloud_node:main

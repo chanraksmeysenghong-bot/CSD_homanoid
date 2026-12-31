@@ -1,0 +1,19 @@
+[3.640s] Invoking command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_lidar': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mongkul/CSD_humanoid/build/csd_humanoid_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mongkul/CSD_humanoid/build/csd_humanoid_lidar/build --no-deps symlink_data
+[4.587s] running develop
+[5.171s] running egg_info
+[5.227s] writing csd_humanoid_lidar.egg-info/PKG-INFO
+[5.227s] writing dependency_links to csd_humanoid_lidar.egg-info/dependency_links.txt
+[5.228s] writing entry points to csd_humanoid_lidar.egg-info/entry_points.txt
+[5.228s] writing requirements to csd_humanoid_lidar.egg-info/requires.txt
+[5.229s] writing top-level names to csd_humanoid_lidar.egg-info/top_level.txt
+[5.344s] reading manifest file 'csd_humanoid_lidar.egg-info/SOURCES.txt'
+[5.346s] writing manifest file 'csd_humanoid_lidar.egg-info/SOURCES.txt'
+[5.407s] running build_ext
+[5.408s] Creating /home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/lib/python3.12/site-packages/csd-humanoid-lidar.egg-link (link to .)
+[5.409s] Installing lidar_clustering_node script to /home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/lib/csd_humanoid_lidar
+[5.410s] Installing lidar_obstacle_node script to /home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/lib/csd_humanoid_lidar
+[5.410s] Installing lidar_pointcloud_node script to /home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/lib/csd_humanoid_lidar
+[5.411s] 
+[5.411s] Installed /home/mongkul/CSD_humanoid/build/csd_humanoid_lidar
+[5.412s] running symlink_data
+[5.549s] Invoked command in '/home/mongkul/CSD_humanoid/build/csd_humanoid_lidar' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mongkul/CSD_humanoid/build/csd_humanoid_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mongkul/CSD_humanoid/build/csd_humanoid_lidar/build --no-deps symlink_data

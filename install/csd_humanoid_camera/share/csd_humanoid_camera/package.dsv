@@ -1,0 +1,9 @@
+source;share/csd_humanoid_camera/hook/pythonpath.ps1
+source;share/csd_humanoid_camera/hook/pythonpath.dsv
+source;share/csd_humanoid_camera/hook/pythonpath.sh
+source;share/csd_humanoid_camera/hook/ament_prefix_path.ps1
+source;share/csd_humanoid_camera/hook/ament_prefix_path.dsv
+source;share/csd_humanoid_camera/hook/ament_prefix_path.sh
+source;../../build/csd_humanoid_camera/share/csd_humanoid_camera/hook/pythonpath_develop.ps1
+source;../../build/csd_humanoid_camera/share/csd_humanoid_camera/hook/pythonpath_develop.dsv
+source;../../build/csd_humanoid_camera/share/csd_humanoid_camera/hook/pythonpath_develop.sh

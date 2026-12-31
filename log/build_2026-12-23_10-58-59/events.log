@@ -1,0 +1,81 @@
+[0.000000] (-) TimerEvent: {}
+[0.000466] (-) JobUnselected: {'identifier': 'csd_humanoid_bringup'}
+[0.000571] (-) JobUnselected: {'identifier': 'csd_humanoid_camera'}
+[0.000626] (-) JobUnselected: {'identifier': 'csd_humanoid_description'}
+[0.000666] (-) JobUnselected: {'identifier': 'csd_humanoid_fusion'}
+[0.000700] (-) JobUnselected: {'identifier': 'csd_humanoid_perception'}
+[0.000732] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.000771] (csd_humanoid_lidar) JobQueued: {'identifier': 'csd_humanoid_lidar', 'dependencies': OrderedDict()}
+[0.003822] (csd_humanoid_lidar) JobStarted: {'identifier': 'csd_humanoid_lidar'}
+[0.098940] (-) TimerEvent: {}
+[0.201687] (-) TimerEvent: {}
+[0.302250] (-) TimerEvent: {}
+[0.404609] (-) TimerEvent: {}
+[0.505162] (-) TimerEvent: {}
+[0.605712] (-) TimerEvent: {}
+[0.708816] (-) TimerEvent: {}
+[0.809306] (-) TimerEvent: {}
+[0.909909] (-) TimerEvent: {}
+[1.010562] (-) TimerEvent: {}
+[1.111292] (-) TimerEvent: {}
+[1.212096] (-) TimerEvent: {}
+[1.313299] (-) TimerEvent: {}
+[1.417400] (-) TimerEvent: {}
+[1.519612] (-) TimerEvent: {}
+[1.620223] (-) TimerEvent: {}
+[1.720805] (-) TimerEvent: {}
+[1.821459] (-) TimerEvent: {}
+[1.923661] (-) TimerEvent: {}
+[2.025285] (-) TimerEvent: {}
+[2.126882] (-) TimerEvent: {}
+[2.227476] (-) TimerEvent: {}
+[2.328221] (-) TimerEvent: {}
+[2.428843] (-) TimerEvent: {}
+[2.529467] (-) TimerEvent: {}
+[2.630787] (-) TimerEvent: {}
+[2.731357] (-) TimerEvent: {}
+[2.831910] (-) TimerEvent: {}
+[2.935471] (-) TimerEvent: {}
+[3.037135] (-) TimerEvent: {}
+[3.137665] (-) TimerEvent: {}
+[3.238227] (-) TimerEvent: {}
+[3.339038] (-) TimerEvent: {}
+[3.439861] (-) TimerEvent: {}
+[3.450623] (csd_humanoid_lidar) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/mongkul/CSD_humanoid/build/csd_humanoid_lidar/build', '--no-deps', 'symlink_data'], 'cwd': '/home/mongkul/CSD_humanoid/build/csd_humanoid_lidar', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'mongkul', 'XDG_SESSION_TYPE': 'x11', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/mongkul', 'CHROME_DESKTOP': 'com.microsoft.VSCode.desktop', 'OLDPWD': '/home/mongkul/CSD_humanoid', 'TERM_PROGRAM_VERSION': '1.150.0', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/com.microsoft.VSCode.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '3375', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'SYSTEMD_EXEC_PID': '3685', 'BUNDLED_DEBUGPY_PATH': '/home/mongkul/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/2002/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '5155', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'mongkul', 'JOURNAL_STREAM': '8:38834', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'mongkul', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/usr/local/cuda/bin:/usr/local/cuda/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/mongkul/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/scripts/noConfigScripts:/home/mongkul/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/usr/share/code/bin/copilot-shim', 'SESSION_MANAGER': 'local/localhost.localdomain:@/tmp/.ICE-unix/3641,unix/localhost.localdomain:/tmp/.ICE-unix/3641', 'INVOCATION_ID': 'e9125ce979ff4a9883bd2db4ed5c3424', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/2002', 'DISPLAY': ':1', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/mongkul/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-e55b979fa8b1c56d.txt', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/mongkul/.config/Code/User/workspaceStorage/9225f2ac61ba8d1225dadf2e42044eba/ms-python.python/pythonrc.py', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/2002/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/2002/vscode-git-e694691aa9.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/2002/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/2002/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/mongkul/CSD_humanoid/build/csd_humanoid_lidar', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'COPILOT_DEBUG_NONCE': '1486732b378831aa77395093ecde6d6c', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/mongkul/CSD_humanoid/build/csd_humanoid_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[3.540037] (-) TimerEvent: {}
+[3.640713] (-) TimerEvent: {}
+[3.741420] (-) TimerEvent: {}
+[3.842118] (-) TimerEvent: {}
+[3.942814] (-) TimerEvent: {}
+[4.043382] (-) TimerEvent: {}
+[4.144006] (-) TimerEvent: {}
+[4.244574] (-) TimerEvent: {}
+[4.312936] (csd_humanoid_lidar) StdoutLine: {'line': b'running develop\n'}
+[4.344736] (-) TimerEvent: {}
+[4.445322] (-) TimerEvent: {}
+[4.545931] (-) TimerEvent: {}
+[4.646589] (-) TimerEvent: {}
+[4.747275] (-) TimerEvent: {}
+[4.847926] (-) TimerEvent: {}
+[4.864368] (csd_humanoid_lidar) StdoutLine: {'line': b'running egg_info\n'}
+[4.916139] (csd_humanoid_lidar) StdoutLine: {'line': b'writing csd_humanoid_lidar.egg-info/PKG-INFO\n'}
+[4.916826] (csd_humanoid_lidar) StdoutLine: {'line': b'writing dependency_links to csd_humanoid_lidar.egg-info/dependency_links.txt\n'}
+[4.917212] (csd_humanoid_lidar) StdoutLine: {'line': b'writing entry points to csd_humanoid_lidar.egg-info/entry_points.txt\n'}
+[4.917594] (csd_humanoid_lidar) StdoutLine: {'line': b'writing requirements to csd_humanoid_lidar.egg-info/requires.txt\n'}
+[4.917937] (csd_humanoid_lidar) StdoutLine: {'line': b'writing top-level names to csd_humanoid_lidar.egg-info/top_level.txt\n'}
+[4.948025] (-) TimerEvent: {}
+[5.032632] (csd_humanoid_lidar) StdoutLine: {'line': b"reading manifest file 'csd_humanoid_lidar.egg-info/SOURCES.txt'\n"}
+[5.034547] (csd_humanoid_lidar) StdoutLine: {'line': b"writing manifest file 'csd_humanoid_lidar.egg-info/SOURCES.txt'\n"}
+[5.048167] (-) TimerEvent: {}
+[5.091935] (csd_humanoid_lidar) StdoutLine: {'line': b'running build_ext\n'}
+[5.092455] (csd_humanoid_lidar) StdoutLine: {'line': b'Creating /home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/lib/python3.12/site-packages/csd-humanoid-lidar.egg-link (link to .)\n'}
+[5.095455] (csd_humanoid_lidar) StdoutLine: {'line': b'Installing lidar_clustering_node script to /home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/lib/csd_humanoid_lidar\n'}
+[5.096566] (csd_humanoid_lidar) StdoutLine: {'line': b'Installing lidar_obstacle_node script to /home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/lib/csd_humanoid_lidar\n'}
+[5.097181] (csd_humanoid_lidar) StdoutLine: {'line': b'\n'}
+[5.097692] (csd_humanoid_lidar) StdoutLine: {'line': b'Installed /home/mongkul/CSD_humanoid/build/csd_humanoid_lidar\n'}
+[5.098088] (csd_humanoid_lidar) StdoutLine: {'line': b'running symlink_data\n'}
+[5.148363] (-) TimerEvent: {}
+[5.205287] (csd_humanoid_lidar) CommandEnded: {'returncode': 0}
+[5.248490] (-) TimerEvent: {}
+[5.249725] (csd_humanoid_lidar) JobEnded: {'identifier': 'csd_humanoid_lidar', 'rc': 0}
+[5.251976] (-) EventReactorShutdown: {}

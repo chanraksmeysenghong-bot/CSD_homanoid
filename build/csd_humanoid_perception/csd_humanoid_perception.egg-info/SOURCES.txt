@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+csd_humanoid_perception/__init__.py
+csd_humanoid_perception/yolo26_node.py
+csd_humanoid_perception.egg-info/PKG-INFO
+csd_humanoid_perception.egg-info/SOURCES.txt
+csd_humanoid_perception.egg-info/dependency_links.txt
+csd_humanoid_perception.egg-info/entry_points.txt
+csd_humanoid_perception.egg-info/requires.txt
+csd_humanoid_perception.egg-info/top_level.txt
+csd_humanoid_perception.egg-info/zip-safe
+resource/csd_humanoid_perception

@@ -1,0 +1,13 @@
+running develop
+running egg_info
+writing csd_humanoid_lidar.egg-info/PKG-INFO
+writing dependency_links to csd_humanoid_lidar.egg-info/dependency_links.txt
+writing requirements to csd_humanoid_lidar.egg-info/requires.txt
+writing top-level names to csd_humanoid_lidar.egg-info/top_level.txt
+reading manifest file 'csd_humanoid_lidar.egg-info/SOURCES.txt'
+writing manifest file 'csd_humanoid_lidar.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/mongkul/CSD_humanoid/install/csd_humanoid_lidar/lib/python3.12/site-packages/csd-humanoid-lidar.egg-link (link to .)
+
+Installed /home/mongkul/CSD_humanoid/build/csd_humanoid_lidar
+running symlink_data

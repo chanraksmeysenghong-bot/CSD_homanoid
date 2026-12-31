@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+csd_humanoid_camera/__init__.py
+csd_humanoid_camera/camera_calibration_node.py
+csd_humanoid_camera/camera_node.py
+csd_humanoid_camera.egg-info/PKG-INFO
+csd_humanoid_camera.egg-info/SOURCES.txt
+csd_humanoid_camera.egg-info/dependency_links.txt
+csd_humanoid_camera.egg-info/entry_points.txt
+csd_humanoid_camera.egg-info/requires.txt
+csd_humanoid_camera.egg-info/top_level.txt
+csd_humanoid_camera.egg-info/zip-safe
+resource/csd_humanoid_camera

@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+csd_humanoid_fusion/__init__.py
+csd_humanoid_fusion/temporary_odometry_node.py
+csd_humanoid_fusion.egg-info/PKG-INFO
+csd_humanoid_fusion.egg-info/SOURCES.txt
+csd_humanoid_fusion.egg-info/dependency_links.txt
+csd_humanoid_fusion.egg-info/entry_points.txt
+csd_humanoid_fusion.egg-info/requires.txt
+csd_humanoid_fusion.egg-info/top_level.txt
+csd_humanoid_fusion.egg-info/zip-safe
+resource/csd_humanoid_fusion
